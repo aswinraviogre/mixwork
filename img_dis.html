@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Display Image Source</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    img {
+      width: 300px;
+      height: auto;
+      border-radius: 10px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #output {
+      margin-top: 15px;
+      font-weight: bold;
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Show Image Source Example</h2>
+
+  
+  <img id="myImage" src="https://www.w3schools.com/html/img_chania.jpg" alt="Sample Image">
+
+  <br>
+
+  <button onclick="showImageSource()">Show Image Source</button>
+
+  <p id="output"></p>
+
+  <script>
+    function showImageSource() {
+      var image = document.getElementById("myImage");
+      
+      var source = image.src;
+      
+      document.getElementById("output").textContent = "Image Source: " + source;
+    }
+  </script>
+
+</body>
+</html>
